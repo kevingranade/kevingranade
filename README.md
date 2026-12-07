@@ -14,11 +14,11 @@ IRC channel: irc.libera.chat channel: [#CataclysmDDA webchat](https://kiwiirc.co
 
 ### Recent activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#89800](https://github.com/CleverRaven/Cataclysm-DDA/pull/89800) in [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA)
-2. 🗣 Commented on [#86817](https://github.com/CleverRaven/Cataclysm-DDA/pull/86817#issuecomment-7295235272) in [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA)
-3. ❌ Closed PR [#86817](https://github.com/CleverRaven/Cataclysm-DDA/pull/86817) in [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA)
-4. 🗣 Commented on [#89802](https://github.com/CleverRaven/Cataclysm-DDA/issues/89802#issuecomment-7286171795) in [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA)
-5. ℹ️ Labeled PR [#89800](https://github.com/CleverRaven/Cataclysm-DDA/pull/89800) in [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA)
+1. ℹ️ Labeled PR [#89888](https://github.com/CleverRaven/Cataclysm-DDA/pull/89888) in [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA)
+2. ℹ️ Labeled PR [#89888](https://github.com/CleverRaven/Cataclysm-DDA/pull/89888) in [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA)
+3. 💪 Opened PR [#89888](https://github.com/CleverRaven/Cataclysm-DDA/pull/89888) in [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA)
+4. 🎉 Merged PR [#89800](https://github.com/CleverRaven/Cataclysm-DDA/pull/89800) in [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA)
+5. 🗣 Commented on [#86817](https://github.com/CleverRaven/Cataclysm-DDA/pull/86817#issuecomment-7295235272) in [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA)
 <!--END_SECTION:activity-->
 
 </td></tr></table>
